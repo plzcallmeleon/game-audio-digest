@@ -1,7 +1,6 @@
 {
   "seenTweets": {},
   "seenVideos": {
-    "prx_18144_922ac143-19e3-478c-a740-2d3167ab6f6c": 1796063932711,
     "tag:soundcloud,2010:tracks/2447923752": 1796175142201,
     "e7955019-9fee-415e-987d-24d9a5302e7a": 1796279493592,
     "b1d8de91-d70e-4f88-b017-f6971c1e8f39": 1796394517801,
@@ -11,7 +10,10 @@
   "seenArticles": {
     "https://www.asoundeffect.com/sale/#superdeals": 1796279504240,
     "https://www.asoundeffect.com/shop": 1796279507135,
-    "https://www.asoundeffect.com/mindfulaudio/": 1796279510300
+    "https://www.asoundeffect.com/mindfulaudio/": 1796279510300,
+    "https://designingsound.org/": 1796669022619,
+    "https://designingsound.org/about/": 1796669023298,
+    "https://designingsound.org/site-policy/": 1796669023997
   },
   "seenRedditPosts": {}
 }
