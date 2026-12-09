@@ -1,7 +1,6 @@
 {
   "seenTweets": {},
   "seenVideos": {
-    "tag:soundcloud,2010:tracks/2447923752": 1796175142201,
     "e7955019-9fee-415e-987d-24d9a5302e7a": 1796279493592,
     "b1d8de91-d70e-4f88-b017-f6971c1e8f39": 1796394517801,
     "tag:soundcloud,2010:tracks/2450209650": 1796483947527,
@@ -16,7 +15,9 @@
     "https://designingsound.org/": 1796669022619,
     "https://designingsound.org/about/": 1796669023298,
     "https://designingsound.org/site-policy/": 1796669023997,
-    "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/": 1796752179356
+    "https://www.asoundeffect.com/24-new-sound-effects-libraries-combat-cloth-rally-cars/": 1796752179356,
+    "https://www.asoundeffect.com/the-odyssey-film-sound/": 1796847007507,
+    "https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/": 1796847007507
   },
   "seenRedditPosts": {}
 }
