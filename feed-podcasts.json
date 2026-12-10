@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-09T20:10:06.020Z",
+  "generatedAt": "2026-12-10T22:06:29.058Z",
   "lookbackHours": 336,
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Tonebenders Podcast",
+      "title": "387- Elsinore &amp; How Quiet Films Are Actually The Hard Ones",
+      "guid": "tag:soundcloud,2010:tracks/2447923752",
+      "url": "https://soundcloud.com/tonebenders-podcast/387-elsinore-how-quiet-films",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "transcript": "Elsinore is a film that is filled with big emotions and the sound crew is tasked with making those emotions resonate deeply. Supervising Sound Editor Danny Sheehan, Dialog Editor Alexey Kutznetsov, Sound Designer Paul Carter and Re-recording Mixers Filiepe Pereira & Paul Cotterell, gather together to discuss the tricky craft of building up the sound of a film with very little music and lots of dramatic dialog. There is no where to hide!!! They also discuss the unique way director Simon Stone approaches the sound of his films and how that changed the way they prepare their tracks. ______ Register For SoundDay LA: Film Edition here: https://luma.com/cn8c9t62 _________ SPONSOR: Cyber Monday is here, and Sound Ideas is bringing you some of its biggest savings of the year! For a limited time, save 50% on all proprietary sound effects libraries, plus discover an exclusive flash sale featuring an incredible discount on one of their most popular collections. Whether you're expanding your sound library or preparing for your next production, now is the perfect time to save. These exclusive offers won't last forever, so don't miss your chance to take advantage of the savings. Visit https://sound-ideas.com/ and explore this year's Cyber Monday deals before they're gone! Episode Notes: https://tonebenderspodcast.com/387-elsinore-how-quiet-films-are-actually-the-hard-ones/ Podcast Homepage: https://tonebenderspodcast.com/ This episode is hosted by Timothy Muirhead"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 1
   }
 }

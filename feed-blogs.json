@@ -1,29 +1,8 @@
 {
-  "generatedAt": "2026-12-09T20:10:10.928Z",
+  "generatedAt": "2026-12-10T22:06:34.002Z",
   "lookbackHours": 72,
-  "blogs": [
-    {
-      "source": "blog",
-      "name": "A Sound Effect Blog",
-      "title": "Behind The Odyssey&#8217;s Epic Sound:",
-      "url": "https://www.asoundeffect.com/the-odyssey-film-sound/",
-      "publishedAt": "2026-12-09T12:02:22.000Z",
-      "author": "",
-      "description": "",
-      "content": "Go behind The Odyssey's epic film sound, with Craig Henighan, Gary A. Rizzo and Willie Burton: The post Behind The Odyssey&#8217;s Epic Sound: appeared first on A Sound Effect ."
-    },
-    {
-      "source": "blog",
-      "name": "A Sound Effect Blog",
-      "title": "18 great new sound effects libraries: Cozy gardening, South Sudan, sci-fi gongs, a Ford Mustang, &#038; more",
-      "url": "https://www.asoundeffect.com/18-new-sound-effects-libraries-south-sudan-sci-fi-gongs/",
-      "publishedAt": "2026-12-09T10:47:50.000Z",
-      "author": "",
-      "description": "",
-      "content": "Explore 18 new sound effects libraries, including South Sudan ambiences, sci-fi gongs, a Ford Mustang, sewing machines, cozy gardening, and more. The post 18 great new sound effects libraries: Cozy gardening, South Sudan, sci-fi gongs, a Ford Mustang, &#038; more appeared first on A Sound Effect ."
-    }
-  ],
+  "blogs": [],
   "stats": {
-    "blogPosts": 2
+    "blogPosts": 0
   }
 }
