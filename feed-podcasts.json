@@ -1,27 +1,8 @@
 {
-  "generatedAt": "2026-12-15T00:52:42.123Z",
+  "generatedAt": "2026-12-16T01:59:45.941Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Soundworks Collection Podcast",
-      "title": "The Sound of Digger",
-      "guid": "66b6b293-a1cd-477c-8f70-77f7ece321bc",
-      "url": "https://podcasters.spotify.com/pod/show/soundworkscollection/episodes/The-Sound-of-Digger-e3thpqs",
-      "publishedAt": "2026-12-04T16:58:03.000Z",
-      "transcript": "<p>In this SoundWorks Collection conversation, the sound team behind Alejandro González Iñárritu’s Digger reveals how they built a soundtrack that shifts between two worlds, plays with perspective, and pulls the audience into the film’s absurd, unsettling journey.</p><p>The conversation explores Iñárritu’s hands-on approach to sound, from playing effects live on set and trying multiple versions of a sound to treating voices and performers like instruments in a full mix. The team also discusses shaping the film’s theatrical soundscape, using the surround field to expand the world, and bringing the story full circle with nature sounds in the end credits.</p><p>Featuring supervising sound editor Richard King; sound re-recording mixers Jon Taylor and Tony Lamberti; production sound mixer Lloyd Dudley; and supervising sound editor and sound re-recording mixer Johnnie Burn.</p>"
-    },
-    {
-      "source": "podcast",
-      "name": "Twenty Thousand Hertz",
-      "title": "A Charlie Brown Christmas: How Vince Guaraldi Made the Music of Peanuts",
-      "guid": "prx_18144_0edbfc7f-e16a-46ab-89e5-9ac781020b64",
-      "url": "https://play.prx.org/listen?ge=prx_18144_0edbfc7f-e16a-46ab-89e5-9ac781020b64&amp;uf=https%3A%2F%2Ffeed.20k.org",
-      "publishedAt": "2026-12-14T11:00:00.000Z",
-      "transcript": "Doug Fraser explore the unlikely story behind these beloved songs, from the rejected B-side that became a surprise hit, to a groundbreaking \"jazz mass\" inside a cathedral, to the unusual Christmas special that TV executives thought would flop. Featuring journalist and author Derrick Bang . Twenty Thousand Hertz is produced by Defacto Sound . Support the show and get ad-free episodes at ⁠⁠⁠⁠⁠⁠⁠⁠⁠ 20k.org/plus ⁠⁠⁠⁠⁠⁠⁠⁠⁠. Subscribe on YouTube⁠⁠⁠⁠⁠⁠⁠⁠⁠ to see our video series. Follow Dallas on ⁠⁠⁠⁠⁠⁠⁠Instagram⁠⁠⁠⁠⁠⁠⁠ , ⁠⁠⁠⁠⁠⁠⁠TikTok⁠⁠⁠⁠⁠⁠⁠ , ⁠⁠Facebook⁠⁠ , and ⁠⁠⁠⁠⁠⁠⁠LinkedIn⁠⁠⁠⁠⁠⁠⁠ . If you know what this week's mystery sound is, tell us at ⁠⁠⁠⁠⁠⁠⁠⁠mystery.20k.org⁠⁠⁠⁠⁠⁠⁠⁠ . Buy Derrick Bang’s book, Vince Guaraldi at the Piano . Subscribe to Doug’s podcast Cozy Critters . Visit ⁠⁠⁠⁠⁠⁠quo.com/20k⁠⁠⁠⁠⁠⁠ for 20% of your first 6 months of business phone software. Automate your business expenses with Ramp and get $250 off at ramp.com/20k . Get three months of free payroll with Gusto at gusto.com/20k . To unlock an exclusive offer on Glean's enterprise AI, visit glean.com/20k . Unlock your finances with Monarch, and get 50% off of your first year at monarch.com/podcast with promo code 20k.]]>"
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 0
   }
 }
