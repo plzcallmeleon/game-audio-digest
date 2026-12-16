@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-16T01:59:45.941Z",
+  "generatedAt": "2026-12-16T16:49:19.227Z",
   "lookbackHours": 336,
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Tonebenders Podcast",
+      "title": "389 - Werwulf (No Spoilers)",
+      "guid": "tag:soundcloud,2010:tracks/2452454574",
+      "url": "https://soundcloud.com/tonebenders-podcast/389-werwulf-no-spoilers",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "transcript": "Damian Volpe and Michael Fentum, join the podcast to discuss their work on the upcoming Robert Egger's film, Werwulf. The cinematography, set design, acting, costumes and all crafts are clicking at extremely high levels in Wefwulf and it was up to the sound team to meet or exceed those standards. With fascinating panning, creative ways to merge wolf sounds into the human voice and using sound to create the general vibe of the film, Damian and Michael had their hands full on this one. ________ SPONSOR: Sound Ideas has extended its sale, giving you more time to take advantage of some of their best deals of the year. The more you spend, the more you save, with discounts of up to 60% on all proprietary sound libraries. Whether you're expanding your sound collection or gearing up for your next big project, now is the perfect time to stock up on professional sound effects. Don't miss out on these limited-time savings, shop the sale today at https://sound-ideas.com/ Episode Notes: Coming Soon Podcast Homepage: https://tonebenderspodcast.com/ This episode is hosted by Timothy Muirhead"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 1
   }
 }
