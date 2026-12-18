@@ -1,13 +1,13 @@
 {
   "seenTweets": {},
   "seenVideos": {
-    "tag:soundcloud,2010:tracks/2447923752": 1796940389058,
     "e7955019-9fee-415e-987d-24d9a5302e7a": 1797029963106,
     "b1d8de91-d70e-4f88-b017-f6971c1e8f39": 1797111861934,
     "tag:soundcloud,2010:tracks/2450209650": 1797195674800,
     "66b6b293-a1cd-477c-8f70-77f7ece321bc": 1797295960745,
     "prx_18144_0edbfc7f-e16a-46ab-89e5-9ac781020b64": 1797295961101,
-    "tag:soundcloud,2010:tracks/2452454574": 1797439759227
+    "tag:soundcloud,2010:tracks/2452454574": 1797439759227,
+    "tag:soundcloud,2010:tracks/2459264064": 1797595810973
   },
   "seenArticles": {
     "https://www.asoundeffect.com/sale/#superdeals": 1797029973737,
@@ -15,7 +15,8 @@
     "https://www.asoundeffect.com/mindfulaudio/": 1797029979668,
     "https://designingsound.org/": 1797386389217,
     "https://designingsound.org/about/": 1797386389801,
-    "https://designingsound.org/site-policy/": 1797386390382
+    "https://designingsound.org/site-policy/": 1797386390382,
+    "https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/": 1797595812614
   },
   "seenRedditPosts": {}
 }
