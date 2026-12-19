@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-18T12:10:13.830Z",
+  "generatedAt": "2026-12-19T11:38:02.010Z",
   "lookbackHours": 72,
-  "blogs": [
-    {
-      "source": "blog",
-      "name": "A Sound Effect Blog",
-      "title": "29 great new sound effects libraries: Electric zaps, dry thunder, underwater soundscapes &#038; much more",
-      "url": "https://www.asoundeffect.com/29-new-sound-effects-libraries-electric-zaps-dry-thunder/",
-      "publishedAt": "2026-12-18T09:40:38.000Z",
-      "author": "",
-      "description": "",
-      "content": "Explore 29 new sound effects libraries, including electric zaps, dry thunder at five distances, guillotines, creature vocals, an army voice plugin, and more: The post 29 great new sound effects libraries: Electric zaps, dry thunder, underwater soundscapes &#038; much more appeared first on A Sound Effect ."
-    }
-  ],
+  "blogs": [],
   "stats": {
-    "blogPosts": 1
+    "blogPosts": 0
   }
 }
