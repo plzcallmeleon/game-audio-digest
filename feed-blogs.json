@@ -1,8 +1,19 @@
 {
-  "generatedAt": "2026-12-22T13:39:36.614Z",
+  "generatedAt": "2026-12-23T13:17:12.592Z",
   "lookbackHours": 72,
-  "blogs": [],
+  "blogs": [
+    {
+      "source": "blog",
+      "name": "A Sound Effect Blog",
+      "title": "How Star Wars Galactic Racer&#8217;s intense game audio was made &#8211; huge audio team interview",
+      "url": "https://www.asoundeffect.com/star-wars-galactic-racer-game-audio/",
+      "publishedAt": "2026-12-22T14:44:18.000Z",
+      "author": "",
+      "description": "",
+      "content": "Get the full story behind the superb sound for Star Wars Galactic Racer - told by the game audio team: The post How Star Wars Galactic Racer&#8217;s intense game audio was made &#8211; huge audio team interview appeared first on A Sound Effect ."
+    }
+  ],
   "stats": {
-    "blogPosts": 0
+    "blogPosts": 1
   }
 }
