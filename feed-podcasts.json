@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-12-24T13:26:56.243Z",
+  "generatedAt": "2026-12-25T13:15:40.158Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Tonebenders Podcast",
-      "title": "392 - Blade Runner 2099",
-      "guid": "tag:soundcloud,2010:tracks/2463200745",
-      "url": "https://soundcloud.com/tonebenders-podcast/392-blade-runner-2099",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "transcript": "Blade Runner 2099 continues a sonic legacy that was started back in 1982, with the release of the original film. The sound team was tasked with creating all new sounds, that also comfortably live within the previously existing Blade Runner world. Brennan Mercer (Supervising Sound Editor), Claire Dobson (Supervising Dialog Editor), Matt Chan (Re-recording Mixer) & Graham Rogers (Re-recording Mixer) sat down with me in the ADR room at Picture Shop Toronto to discuss the challenges this series presented them. ______SPONSOR: Sound Ideas has extended its sale, giving you more time to take advantage of some of their best deals of the year. The more you spend, the more you save, with discounts of up to 60% on all proprietary sound libraries. Whether you're expanding your sound collection or gearing up for your next big project, now is the perfect time to stock up on professional sound effects. Don't miss out on these limited-time savings, shop the sale today at https://sound-ideas.com/ Episode Notes: https://tonebenderspodcast.com/392-blade-runner-2099/ Podcast Homepage: https://tonebenderspodcast.com/ This episode is hosted by Timothy Muirhead"
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 1
+    "podcastEpisodes": 0
   }
 }
