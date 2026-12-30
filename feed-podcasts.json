@@ -1,27 +1,8 @@
 {
-  "generatedAt": "2026-12-29T14:41:30.154Z",
+  "generatedAt": "2026-12-30T13:49:02.160Z",
   "lookbackHours": 336,
-  "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Soundworks Collection Podcast",
-      "title": "Blade Runner 2099: Field Recordings",
-      "guid": "882dbb85-c0c6-4d0b-b12b-e83e2d415810",
-      "url": "https://podcasters.spotify.com/pod/show/soundworkscollection/episodes/Blade-Runner-2099-Field-Recordings-e3ur27t",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "transcript": "<p>Paper-mâché, not glass: the sound of Blade Runner 2099 is handmade, worn and strange. Inspired by the worlds of Philip K. Dick and Ridley Scott's original, and built from source recordings by a community of fellow sound recordists. Hear the sources, and discover the field recordists who captured them with Brennan Mercer (Sound Designer / Co-Supervising Sound Editor)</p>"
-    },
-    {
-      "source": "podcast",
-      "name": "Tonebenders Podcast",
-      "title": "393 - Michael (Worldizing Everything!)",
-      "guid": "tag:soundcloud,2010:tracks/2465532597",
-      "url": "https://soundcloud.com/tonebenders-podcast/393-michael-worldizing",
-      "publishedAt": "2026-12-29T00:00:00.000Z",
-      "transcript": "The new massive hit bio pic, Michael, from Director Antoine Fuqua, covers the early life of the King of Pop...Michael Jackson. This is a film that relies on the sound team to deliver realistic and exciting live performances, with crowds that evolve from enthusiastic to full on mania! The sound team was on board very early on creating surround mixes of some of the most famous songs ever recorded. One technique used was to \"worldize' the music and crowds from every performance, by playing the songs back through actual stadium PAs and recording them again, within that environment. Re-recording Mixers Paul Massey & David Giammarco are joined by Supervising Sound Editor John Warhurst to discuss building stadium crowd chants from scratch, making the film sound bigger with each new performance and lots more. ______SPONSOR: Sound Ideas has extended its sale, giving you more time to take advantage of some of their best deals of the year. The more you spend, the more you save, with discounts of up to 60% on all proprietary sound libraries. Whether you're expanding your sound collection or gearing up for your next big project, now is the perfect time to stock up on professional sound effects. Don't miss out on these limited-time savings, shop the sale today at https://sound-ideas.com/ Episode Notes: https://tonebenderspodcast.com/393-michael-worldizing-everything/ Podcast Homepage: https://tonebenderspodcast.com/ This episode is hosted by Timothy Muirhead"
-    }
-  ],
+  "podcasts": [],
   "stats": {
-    "podcastEpisodes": 2
+    "podcastEpisodes": 0
   }
 }

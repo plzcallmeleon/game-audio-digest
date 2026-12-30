@@ -1,19 +1,8 @@
 {
-  "generatedAt": "2026-12-29T14:41:33.650Z",
+  "generatedAt": "2026-12-30T13:49:07.402Z",
   "lookbackHours": 72,
-  "blogs": [
-    {
-      "source": "blog",
-      "name": "A Sound Effect Blog",
-      "title": "20 great new sound effects libraries: Vintage F1 cars, retro arcade, temple chants, designed thunder &#038; more",
-      "url": "https://www.asoundeffect.com/20-new-sound-effects-libraries-vintage-f1-retro-arcade/",
-      "publishedAt": "2026-12-29T10:01:05.000Z",
-      "author": "",
-      "description": "",
-      "content": "Explore 20 new sound effects libraries, including vintage 1960s F1 cars, retro arcade sounds, London trains, synthesized thunder, Buddhist chants, and more: The post 20 great new sound effects libraries: Vintage F1 cars, retro arcade, temple chants, designed thunder &#038; more appeared first on A Sound Effect ."
-    }
-  ],
+  "blogs": [],
   "stats": {
-    "blogPosts": 1
+    "blogPosts": 0
   }
 }
