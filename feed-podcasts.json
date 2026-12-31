@@ -1,8 +1,18 @@
 {
-  "generatedAt": "2026-12-30T13:49:02.160Z",
+  "generatedAt": "2026-12-31T14:00:23.124Z",
   "lookbackHours": 336,
-  "podcasts": [],
+  "podcasts": [
+    {
+      "source": "podcast",
+      "name": "Tonebenders Podcast",
+      "title": "394 - Wildwood (Live From SoundDay LA)",
+      "guid": "tag:soundcloud,2010:tracks/2467257501",
+      "url": "https://soundcloud.com/tonebenders-podcast/394-wildwood-live-from",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "transcript": "Wildwood's Supervising Sound Editors, Ben Meechan & Luke Gentry, are joined by picture editor Christopher Murrie-Green at SoundDay LA to talk with Tonebenders about their work on this fantastic stop motion film. The audio team was tasked with bringing the puppets on screen to life with sound, giving them weight and power. They also discuss designing sound for massive battle sequences and the collaboration between the picture, music and audio post departments. Big Thanks to SoundDay LA sponsors: Sound Ideas (https://sound-ideas.com/), Hush (https://hush.audio/)& Sound Radix (https://www.soundradix.com/). ________SPONSOR: Sound Ideas has extended its sale, giving you more time to take advantage of some of their best deals of the year. The more you spend, the more you save, with discounts of up to 60% on all proprietary sound libraries. Whether you're expanding your sound collection or gearing up for your next big project, now is the perfect time to stock up on professional sound effects. Don't miss out on these limited-time savings, shop the sale today at https://sound-ideas.com/ Episode Notes: https://tonebenderspodcast.com/394-wildwood-live-from-soundday-la/ Podcast Homepage: https://tonebenderspodcast.com/ This episode is hosted by Timothy Muirhead"
+    }
+  ],
   "stats": {
-    "podcastEpisodes": 0
+    "podcastEpisodes": 1
   }
 }
